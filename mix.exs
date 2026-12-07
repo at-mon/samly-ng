@@ -37,8 +37,8 @@ defmodule Samly.Mixfile do
   defp deps do
     [
       {:plug, "~> 1.20"},
-      {:saxy, "~> 1.6"},
-      {:bandit, "~> 1.14", only: :test},
+      {:saxy, "~> 1.7"},
+      {:bandit, "~> 1.15", only: :test},
       {:stream_data, "~> 1.4", only: :test},
       {:ex_unit_json, "~> 0.4", only: [:dev, :test], runtime: false},
       {:dialyzer_json, "~> 0.1", only: [:dev, :test], runtime: false},
